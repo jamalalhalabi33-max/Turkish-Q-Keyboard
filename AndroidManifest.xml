@@ -9,12 +9,12 @@
     <application
         android:icon="@mipmap/ic_launcher"
         android:banner="@drawable/banner"
-        android:label="Türkçe Q Klavye"
+        android:label="Turkish Q Keyboard"
         android:allowBackup="false">
 
         <service
             android:name=".TrKeyboard"
-            android:label="Türkçe Q Klavye"
+            android:label="Turkish Q Keyboard"
             android:permission="android.permission.BIND_INPUT_METHOD"
             android:exported="true">
             <intent-filter>

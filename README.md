@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/icon-512.png" alt="trklavye" width="160" />
+<img src="docs/icon-512.png" alt="Turkish Q Keyboard" width="160" />
 
-# trklavye
+# Turkish Q Keyboard
 
 **A Turkish Q keyboard for Android TV boxes whose firmware has no physical keyboard layout setting.**
 
