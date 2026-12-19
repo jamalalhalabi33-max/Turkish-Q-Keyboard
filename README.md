@@ -32,6 +32,8 @@ adb install -r build/TurkceQKlavye.apk
 
 Android installs an update over an existing copy only when both are signed with the same key, so keep a backup of your keystore. It never enters this repo.
 
+Pushes to `main` also build a debug-signed APK and update the **Latest Debug Build** pre-release on GitHub. The workflow can also be started manually from the Actions tab. Its temporary debug key is not suitable for publishing production updates.
+
 ## Usage
 
 Pick the Turkish Q keyboard in Settings > Device Preferences > Keyboard.
